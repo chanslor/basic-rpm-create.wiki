@@ -9,7 +9,7 @@ In this example, you need work from your $HOME directory.
  cp .rpmmacros  $HOME 
  
 2.) 
- cd $HOME/basic-rpm-create/SPECS 
+ cd $HOME/basic-rpm-create/SPECS  
  rpmbuild -bb hello.spec 
  
  Should have created rpm in  $HOME/basic-rpm-create/RPMS/
